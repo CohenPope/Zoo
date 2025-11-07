@@ -1,0 +1,32 @@
+body{
+       background-color: #E3CCA1;
+    font-family: "Arial Black",
+}
+    /*Test Tag Styles*/
+    h1{
+        font-family: "Arial Black", 
+    }
+    h2{
+        font-weight: normal;
+        margin-top: 8px;
+        font-size: 26;
+    }
+    h3{
+        font-weight: bold;
+        margin-top: 8px;
+        font-size: 26px;
+        color: #40331E;
+    }
+    p{
+        margin-top: 6px;
+        margin-bottom: 6px;
+        font-size: 16px;
+        color: #40331E;
+        padding: 10px;
+    }
+    /*Link Styles*/
+    a:link a:visited{
+        color: #900;
+        text-decoration: underline;
+
+    }
